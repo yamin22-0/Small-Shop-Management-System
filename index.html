@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Small Shop Stock Management</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="./src/css/output.css">
+</head>
+
+<body class="bg-light text-dark font-sans">
+
+  <nav class="bg-secondary">
+    <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+      <div class="flex items-center gap-3">
+        <img src="./image/logo.png" class="h-9">
+        <span class="text-white font-bold text-xl">SmallShop</span>
+      </div>
+      <div class="flex gap-6 text-sm text-gray-300">
+        <a href="#hero" class="hover:text-white">Home</a>
+        <a href="#dashboard" class="hover:text-white">Dashboard</a>
+      </div>
+    </div>
+  </nav>
+
+  <header id="hero" class="h-[70vh] flex items-center bg-gray-50">
+    <div class="max-w-6xl mx-auto px-6 grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+
+      <div>
+        <h1 class="text-4xl md:text-5xl font-extrabold mb-4 text-gray-900">
+          Small Shop Stock Management
+        </h1>
+        <p class="text-gray-600 mb-8 max-w-lg">
+          Many local shops struggle to track stock manually.
+          This system helps shop owners manage products, quantities,
+          and prices digitally in one place.
+        </p>
+        <a href="#dashboard"
+           class="inline-block bg-primary text-white px-8 py-3 rounded-lg font-semibold hover:opacity-90">
+          Open Dashboard
+        </a>
+      </div>
+
+      <div class="w-full h-[320px] md:h-[420px] rounded-xl overflow-hidden shadow-lg">
+        <img
+          src="./image/heroo.jpg"
+          alt="Shop dashboard preview"
+          class="w-full h-full object-cover"
+        >
+      </div>
+
+    </div>
+  </header>
+
+  <main id="dashboard" class="max-w-6xl mx-auto px-6 py-16">
+
+    <h2 class="text-3xl font-bold mb-8">Stock Dashboard</h2>
+
+    <form id="product-form" class="bg-white p-6 rounded-xl shadow grid grid-cols-1 md:grid-cols-4 gap-4 mb-12">
+      <input id="name" type="text" placeholder="Product name" class="border rounded-lg px-4 py-2" required>
+      <input id="quantity" type="number" placeholder="Quantity" class="border rounded-lg px-4 py-2" required>
+      <input id="price" type="number" placeholder="Price" class="border rounded-lg px-4 py-2" required>
+      <button type="submit" class="bg-secondary text-white rounded-lg font-semibold">
+        Save Product
+      </button>
+    </form>
+
+    <div id="product-list" class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6"></div>
+
+  </main>
+
+  <footer class="bg-dark text-gray-300">
+  <div class="max-w-6xl mx-auto px-6 py-16 flex flex-col md:flex-row justify-between gap-12">
+
+  
+    <div>
+      <h4 class="text-white font-semibold mb-4 text-lg">Quick Links</h4>
+      <ul class="space-y-2 text-sm">
+        <li><a href="#hero" class="hover:text-white">Home</a></li>
+        <li><a href="#dashboard" class="hover:text-white">Dashboard</a></li>
+        <li><a href="#" class="hover:text-white">About</a></li>
+        <li><a href="#" class="hover:text-white">Help</a></li>
+      </ul>
+    </div>
+
+   
+    <div>
+      <h4 class="text-white font-semibold mb-4 text-lg">Contact Us</h4>
+      <ul class="space-y-2 text-sm text-gray-400">
+        <li>Email: support@smallshop.com</li>
+        <li>Phone: +254 700 000 000</li>
+        <li>Location: Nairobi, Kenya</li>
+      </ul>
+    </div>
+
+   
+    <div>
+      <h4 class="text-white font-semibold mb-4 text-lg">Follow Us</h4>
+      <ul class="space-y-2 text-sm text-gray-400">
+        <li><a href="#" class="hover:text-white">Facebook</a></li>
+        <li><a href="#" class="hover:text-white">Instagram</a></li>
+        <li><a href="#" class="hover:text-white">Twitter</a></li>
+      </ul>
+    </div>
+
+  </div>
+
+  <div class="border-t border-gray-700 text-center py-6 text-sm text-gray-500">
+    © 2026 SmallShop. All rights reserved.
+  </div>
+</footer>
+
+  
+  <script src="./index.js"></script>
+</body>
+</html>

@@ -1,0 +1,22 @@
+{
+  "products": [
+    {
+      "name": "Notebook",
+      "quantity": 50,
+      "price": 2,
+      "id": "1"
+    },
+    {
+      "id": "2",
+      "name": "Pen",
+      "quantity": 100,
+      "price": 1.2
+    },
+    {
+      "id": "3",
+      "name": "Pencil",
+      "quantity": 80,
+      "price": 0.8
+    }
+  ]
+}
